@@ -1,0 +1,18 @@
+# Credentials
+token.pickle
+client_secret*.json
+src/client_secret*.json
+
+# Assets/Output
+output/
+assets/audio/background.mp3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+
+# Logs
+*.log
